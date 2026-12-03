@@ -1,6 +1,7 @@
 '@metadata':
     authors:
         - Hedda
+        - Leo
 forms.poll_cohost_type.user.label: Kullanıcı
 forms.poll_cohost_type.user.search: 'Kullanıcı ara'
 forms.poll_cohost_type.right.label: Sağ
@@ -65,6 +66,7 @@ errors.generic.sorry: 'Yaşanan aksaklık için özür dileriz.'
 errors.generic.title: 'Bir hata oluştu!'
 forms.apply: Uygula
 forms.cancel: İptal
+forms.save: Kaydet
 forms.localized_description_item.locale.label: Dil
 forms.localized_description_item.text.label: Açıklama
 forms.localized_title_item.locale.label: Dil

@@ -26,7 +26,6 @@ base.copy: Copiar
 base.download: Descargar
 base.edit: Editar
 forms.cancel: Cancelar
-forms.save: Guardar
 forms.localized_description_item.locale.label: Idioma
 forms.localized_description_item.text.label: Descripción
 forms.localized_title_item.locale.label: Idioma
@@ -95,23 +94,7 @@ polls.show.no_vote: 'Todavía no hay votos en esta encuesta.'
 polls.show.poll: Encuesta
 polls.show.print: Imprimir
 polls.show.results: Resultados
-polls.show.results.winner.title: 'Opción ganadora'
-polls.show.results.winner.title_plural: 'Opciones ganadoras (empate)'
-polls.show.results.winner.info: 'La encuesta ha finalizado. La opción seleccionada por la comunidad es:'
-polls.show.results.winner.info_plural: 'La encuesta ha finalizado con un empate entre las siguientes opciones:'
-polls.show.results.winner.votes: '{countYes, plural, one {1 voto afirmativo} other {# votos afirmativos}}'
-polls.show.results.winner.no_votes: 'La encuesta ha finalizado sin votos afirmativos registrados.'
-polls.show.results.add_to_calendar: 'Añadir al calendario'
-polls.show.results.calendar.google: 'Google Calendar'
-polls.show.results.calendar.google_desc: 'Guardar directamente en tu cuenta de Google'
-polls.show.results.calendar.ics: 'iCalendar / Nextcloud (.ics)'
-polls.show.results.calendar.ics_desc: 'Archivo estándar para Nextcloud, Thunderbird, Apple Calendar y Outlook'
-polls.show.results.calendar.outlook: 'Outlook / Office 365'
-polls.show.results.calendar.outlook_desc: 'Abrir en Outlook Web o cuenta Microsoft 365'
-polls.show.results.calendar.webcal: 'Webcal (Aplicación local)'
-polls.show.results.calendar.webcal_desc: 'Abrir directamente con la app de calendario de tu equipo'
 polls.show.results.info: '{countChoices, plural, one {La opción preferida con <strong>{countYes} sí</strong> es:} other {Las opciones preferidas con <strong>{countYes} sí</strong> son:}}'
-polls.show.results.provisional_note: 'La votación continúa abierta. La opción ganadora se proclamará una vez se cierre la encuesta.'
 polls.show.results.results_graph: 'Gráfico de resultados'
 polls.show.results.title: Resultados
 polls.show.share: Compartir
@@ -337,10 +320,3 @@ polls.table.toolbar.show_more.label: 'Expandir la fila'
 polls.table.toolbar.show_more.title: 'Expandir la fila para ver todas las etiquetas'
 polls.votes.maybe.count_alt: '(+{count})'
 polls.votes.sum: Suma
-community.polls.votes_count: '{count, plural, one {# voto} other {# votos}}'
-community.settings.localized_descriptions.title: 'Descripciones traducidas'
-community.settings.localized_descriptions.help: 'Añade descripciones para esta comunidad en otros idiomas para que los miembros y visitantes la vean en su idioma.'
-community.settings.localized_descriptions.label: 'Traducciones de la descripción'
-community.settings.localized_descriptions.desc_in_lang: 'Descripción en este idioma'
-community.settings.localized_descriptions.add: 'Añadir descripción traducida'
-community.members.add_manual.button_toggle: 'Añadir miembro'
