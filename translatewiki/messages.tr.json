@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"Hedda"
+			"Hedda",
+			"Leo"
 		]
 	},
 	"forms.poll_cohost_type.user.label": "Kullanıcı",
@@ -60,6 +61,7 @@
 	"errors.generic.title": "Bir hata oluştu!",
 	"forms.apply": "Uygula",
 	"forms.cancel": "İptal",
+	"forms.save": "Kaydet",
 	"forms.localized_description_item.locale.label": "Dil",
 	"forms.localized_description_item.text.label": "Açıklama",
 	"forms.localized_title_item.locale.label": "Dil",

@@ -30,6 +30,7 @@
 	"poll.type.invalid": "목록에서 유형을 선택하세요.",
 	"proposal.label.max_length": "제안을 $1자 이내로 입력하세요.",
 	"proposal.label.required": "제안을 입력하세요.",
+	"proposal.max_votes.positive": "최대 투표수는 0보다 커야 합니다.",
 	"user.author_name.already_used": "다른 이름을 입력하세요. 이 이름은 이미 사용 중입니다.",
 	"user.username.already_used": "다른 사용자 이름을 입력하세요. 이 이름은 이미 사용 중입니다.",
 	"user.username.max_length": "사용자 이름을 $1자 이내로 입력하세요.",
