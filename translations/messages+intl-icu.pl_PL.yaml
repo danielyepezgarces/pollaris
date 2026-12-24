@@ -1,0 +1,575 @@
+'@metadata':
+    authors:
+        - PanWor
+forms.poll_cohost_type.user.label: Osoba
+forms.poll_cohost_type.user.search: 'Wyszukaj osobę'
+forms.poll_cohost_type.right.label: Uprawnienie
+forms.poll_cohost_type.right.edit: 'Tylko edycja'
+forms.poll_cohost_type.right.full: 'Pełny dostęp (z możliwością usuwania)'
+forms.poll_form.cohosts.add: 'Dodaj osobę współorganizującą'
+forms.poll_form.cohosts.remove: Usuń
+forms.poll_form.cohosts.label: 'Osoby współorganizujące (współtworzące)'
+forms.poll_form.cohosts.help: 'Wybierz inne osoby, które będą mogły edytować ankietę.'
+forms.slot_type.start_time.label: 'Godzina rozpoczęcia (opcjonalne)'
+forms.slot_type.end_time.label: 'Godzina zakończenia (opcjonalne)'
+forms.poll_form.duration.label: 'Domyślny czas trwania każdej opcji'
+forms.poll_form.duration.help: "Czas trwania w\_minutach stosowany dla wszystkich opcji, jeśli nie\_określono godziny rozpoczęcia lub zakończenia."
+forms.poll_form.duration.unit: min
+admin.polls.admin_link: 'Link administracyjny'
+admin.polls.author: 'Osoba tworząca'
+admin.polls.created_at: Utworzono
+admin.polls.my_title: 'Moje ankiety'
+admin.polls.none: 'Nie znaleziono żadnych pasujących ankiet.'
+admin.polls.not_completed: 'Nieukończona ankieta'
+admin.polls.public_link: 'Link publiczny'
+admin.polls.search: Szukaj
+admin.polls.title: 'Lista ankiet'
+admin.title: Administracja
+answers.value.maybe: 'W razie potrzeby'
+answers.value.no: Nie
+answers.value.yes: Tak
+base.copied: Skopiowano!
+base.copy: Skopiuj
+base.default_title: 'Witaj w {appName}!'
+base.download: Pobierz
+base.edit: Edytuj
+calendar.hints.dates_period: 'Wskazówka: możesz zaznaczyć zakres dat, przytrzymując klawisz <kbd>Shift</kbd>.'
+calendar.patterns.next_month: 'Następny miesiąc (__date__)'
+calendar.patterns.previous_month: 'Poprzedni miesiąc (__date__)'
+emails.hello: 'Cześć, {name},'
+emails.link_to_poll: 'Swoją ankietę znajdziesz pod adresem: {url}'
+emails.new_comment.posted: 'Nowy komentarz w ankiecie „{poll_name}” dodany przez {commenter_name}.'
+emails.new_comment.subject: 'Nowy komentarz w ankiecie: {poll_name}'
+emails.new_poll_admin.created: "Właśnie utworzono ankietę „{poll_name}”. Możesz ją edytować w\_dowolnym momencie, klikając następujący link:"
+emails.new_poll_admin.keep_it_secret: 'Zachowaj ten link wyłącznie dla siebie!'
+emails.new_poll_admin.subject: 'Nowa ankieta: {poll_name}'
+emails.new_vote.subject: 'Nowy głos w ankiecie: {poll_name}'
+emails.new_vote.voted: 'Nowy głos w ankiecie „{poll_name}” oddany przez {voter_name}.'
+emails.polls_list.here_is_the_list: "Oto lista ankiet administrowanych przez Ciebie na\_{appName}:"
+emails.polls_list.subject: 'Lista Twoich ankiet'
+emails.share.body: |-
+    Dzień dobry!
+
+    Dostępna jest ankieta, w której można podzielić się swoją opinią. Możesz wziąć w niej udział pod tym linkiem: {poll_url}
+
+    Z góry dziękujemy.
+
+    Pozdrawiamy,
+emails.share.subject: 'Zaproszenie do udziału w ankiecie: {poll_name}'
+errors.404.description: "Nie udało się odnaleźć żądanej strony. Sprawdź, czy w\_adresie URL nie\_ma literówki."
+errors.404.title: 'Nie znaleziono strony!'
+errors.back_home: 'Wróć na stronę główną'
+errors.generic.description: "Przekaż administracji informację, jakie czynności były wykonywane w\_momencie wystąpienia błędu. Zostanie on naprawiony tak\_szybko, jak to możliwe."
+errors.generic.sorry: 'Przepraszamy za wszelkie niedogodności.'
+errors.generic.title: 'Wystąpił błąd!'
+forms.apply: Zastosuj
+forms.cancel: Anuluj
+forms.save: Zapisz
+forms.localized_description_item.locale.label: Język
+forms.localized_description_item.text.label: Opis
+forms.localized_title_item.locale.label: Język
+forms.localized_title_item.text.label: Tytuł
+forms.poll_form.description.help: "Główny opis ankiety (obsługuje Markdown). Zostanie wyświetlony, jeśli nie\_podano opisu w\_języku osoby przeglądającej."
+forms.poll_form.localized_descriptions.add: 'Dodaj przetłumaczony opis'
+forms.poll_form.localized_descriptions.help: "Dodaj opis ankiety w\_wybranych językach. Osoby odwiedzające automatycznie zobaczą opis w\_swoim języku lub tłumaczenie na\_żywo, jeśli ich przeglądarka je\_obsługuje."
+forms.poll_form.localized_descriptions.label: 'Opisy w innych językach'
+forms.poll_form.localized_descriptions.remove: 'Usuń tłumaczenie'
+forms.poll_form.localized_titles.add: 'Dodaj przetłumaczony tytuł'
+forms.poll_form.localized_titles.help: "Dodaj tytuł ankiety w\_wybranych językach. Osoby odwiedzające automatycznie zobaczą tytuł w\_swoim języku lub tłumaczenie na\_żywo, jeśli ich przeglądarka je\_obsługuje."
+forms.poll_form.localized_titles.label: 'Tytuły w innych językach'
+forms.poll_form.localized_titles.remove: 'Usuń tłumaczenie'
+forms.comment_form.author_name.label: 'Twoja nazwa'
+forms.comment_form.content.label: 'Twoja wiadomość'
+forms.comment_form.submit: Opublikuj
+forms.complete: Zakończ
+forms.confirm: Potwierdź
+forms.date_type.label.label_pattern: 'Data __number__'
+forms.error: Błąd
+forms.labels.max_length: '(maks. {length} znaków)'
+forms.labels.optional: (opcjonalne)
+forms.labels.optional_and_max_length: '(opcjonalne, maks. {length} znaków)'
+forms.login.password: Hasło
+forms.login.username: 'Nazwa konta'
+forms.next: Dalej
+forms.poll_authentication_form.password.label: Hasło
+forms.poll_authentication_form.submit: Uwierzytelnij
+forms.poll_dates_form.add_date: 'Dodaj datę'
+forms.poll_dates_form.enter_manually: 'Wpisz daty ręcznie'
+forms.poll_dates_form.remove_date: 'Usuń datę'
+forms.poll_dates_form.use_calendar: 'Wybierz daty z kalendarza'
+forms.poll_form.timezone_mode.label: 'Strefa czasowa odniesienia dla ankiety'
+forms.poll_form.timezone_mode.help: "Daty i\_przedziały czasowe będą interpretowane według wybranej strefy czasowej. Strefa czasowa serwera: {timezone}."
+forms.poll_form.timezone_mode.server: 'Strefa czasowa serwera ({timezone})'
+forms.poll_form.timezone_mode.browser: 'Moja bieżąca strefa czasowa'
+forms.poll_deletion_form.submit: 'Chcę usunąć tę ankietę'
+forms.poll_form.author_email.help: "Twój adres nie\_zostanie udostępniony innym osobom biorącym udział w\_ankiecie. Posłuży wyłącznie do\_odnalezienia ankiety w\_razie zgubienia jej\_adresu oraz do\_powiadamiania o\_nowych głosach."
+forms.poll_form.author_email.label: 'Twój adres e-mail'
+forms.poll_form.author_email.coming_soon: Wkrótce
+forms.poll_form.author_name.label: 'Twoja nazwa'
+forms.poll_form.author_name.label.wikimedia: 'Twoja nazwa konta Wikimedia'
+forms.poll_form.author_name.label.edit: 'Osoba tworząca ankietę'
+forms.poll_form.author_email.label.edit: 'E-mail osoby tworzącej ankietę'
+forms.poll_form.closed_at.help: 'Głosowanie będzie możliwe do tej daty.'
+forms.poll_form.closed_at.label: 'Data zamknięcia ankiety'
+forms.poll_form.description.label: Opis
+forms.poll_form.title.label: 'Nazwa ankiety'
+forms.poll_proposals_form.add_proposal: 'Dodaj propozycję'
+forms.poll_proposals_form.remove_proposal: 'Usuń propozycję'
+forms.poll_settings_form.are_results_public.label: 'Wyniki są widoczne dla wszystkich osób biorących udział'
+forms.poll_settings_form.is_publicly_listed.help: "Wyświetlaj tę\_ukończoną ankietę w\_katalogu publicznym. Mogą się w\_nim pojawiać tylko ankiety z\_publicznymi wynikami."
+forms.poll_settings_form.is_publicly_listed.label: "Wyświetlaj tę ankietę w\_katalogu publicznym"
+forms.poll_settings_form.disable_maybe.label: "Wyłącz głosy „w\_razie potrzeby”"
+forms.poll_settings_form.max_votes.label: "Maksymalna liczba głosów „tak” na\_propozycję"
+forms.poll_settings_form.min_wikimedia_account_age_months.help: "Głosować będą mogły tylko osoby, których konto Wikimedia ma co\_najmniej taki staż."
+forms.poll_settings_form.min_wikimedia_account_age_months.label: "Minimalny staż konta Wikimedia (w\_miesiącach)"
+forms.poll_settings_form.min_wikimedia_edits.require_both: 'Projekt oraz minimalna liczba edycji muszą zostać skonfigurowane razem.'
+forms.poll_settings_form.min_wikimedia_edits_count.help: "Głosować będą mogły tylko osoby mające co\_najmniej tyle edycji w\_wybranym projekcie."
+forms.poll_settings_form.min_wikimedia_edits_count.label: "Minimalna liczba edycji w\_tym projekcie Wikimedia"
+forms.poll_settings_form.min_wikimedia_edits_project.help: 'Możesz wpisać nazwę bazy danych projektu Wikimedia lub wkleić jego adres URL, np. plwiki, commonswiki, wikidatawiki albo https://pl.wikipedia.org.'
+forms.poll_settings_form.min_wikimedia_edits_project.label: 'Nazwa bazy danych projektu Wikimedia dla minimalnej liczby edycji'
+forms.poll_settings_form.notify_on_comments.label: "Powiadamiaj e-mailem o\_każdym komentarzu"
+forms.poll_settings_form.notify_on_votes.label: "Powiadamiaj e-mailem o\_każdym głosie"
+forms.poll_settings_form.password.label: Hasło
+forms.poll_settings_form.password.leave_empty_to_keep: 'Pozostaw puste, aby zachować obecne hasło.'
+forms.poll_settings_form.password.protect: 'Zabezpiecz ankietę hasłem'
+forms.poll_settings_form.password_for_votes_only.label: 'Wyniki można przeglądać bez hasła'
+forms.poll_settings_form.repeat_password.label: 'Powtórz hasło'
+forms.poll_settings_form.slug.help: "Pamiętaj, że\_zmiana linku do\_ankiety sprawia, że\_jest ona łatwiej dostępna dla wszystkich. Zalecamy zabezpieczenie jej hasłem."
+forms.poll_settings_form.slug.label: 'Wpisz link do ankiety'
+forms.poll_settings_form.vote_no_by_default.label: "Domyślnie głosuj „nie”, jeśli nie\_udzielono odpowiedzi"
+forms.poll_slots_form.add_slot: 'Dodaj przedział czasowy'
+forms.poll_slots_form.remove_slot: 'Usuń przedział czasowy'
+forms.preferences.color_scheme.auto: Automatyczny
+forms.preferences.color_scheme.dark: Ciemny
+forms.preferences.color_scheme.label: 'Motyw kolorystyczny'
+forms.preferences.color_scheme.light: Jasny
+forms.preferences.locale.label: Język
+forms.previous: Wstecz
+forms.proposal_type.label.label_pattern: 'Propozycja __number__'
+forms.proposal_type.max_votes.label: 'Maks. liczba głosów „tak”'
+forms.proposal_type.max_votes.help: 'Opcjonalny indywidualny limit dla tej opcji (nadpisuje domyślne ustawienie ankiety).'
+forms.search_polls_form.email.help: "Wyślemy Ci\_linki do\_utworzonych przez Ciebie ankiet."
+forms.search_polls_form.email.label: 'Twój adres e-mail'
+forms.search_polls_form.submit: Wyślij
+forms.slot_type.label.label_pattern: 'Przedział czasowy __number__'
+forms.slots_form.day: Dzień
+forms.vote_form.author_name.label: 'Twoja nazwa'
+forms.vote_form.leave_confirmation: "Twój głos nie został jeszcze potwierdzony. Kontynuując, utracisz wprowadzone dane. Czy na\_pewno chcesz kontynuować?"
+forms.vote_form.password.help: "Do oddania głosu w\_tej ankiecie wymagane jest hasło."
+forms.vote_form.password.label: Hasło
+forms.vote_form.required_choice: "Wybierz co\_najmniej jedną z\_powyższych opcji."
+forms.vote_form.submit.label: Zagłosuj
+home.create_poll: 'Utwórz nową ankietę'
+home.free_software: "Pollaris to\_wolne oprogramowanie na\_licencji AGPL\_3."
+home.free_software.custom: "{appName} korzysta z\_narzędzia Pollaris – wolnego oprogramowania na\_licencji AGPL\_3."
+home.intro: "Użyj tego narzędzia do\_ankiet, aby\_szybko, prosto i\_otwarcie organizować edytony, spotkania, kampanie oraz konsultacje w\_społeczności."
+home.my_polls_and_votes: 'Moje ankiety i głosy'
+home.public_polls: 'Przeglądaj otwarte ankiety publiczne'
+home.show.poll.deleted: 'Twoja ankieta została pomyślnie usunięta.'
+home.source_code: 'Przejdź do kodu źródłowego.'
+home.title: "Koordynuj wydarzenia i\_podejmuj decyzje razem ze\_swoją społecznością Wikimedia."
+home.welcome: 'Witaj, {name}'
+home.stats.communities: '{count, plural, one {aktywna społeczność} other {aktywnych społeczności}}'
+home.stats.polls: '{count, plural, one {utworzona ankieta} other {utworzonych ankiet}}'
+home.stats.votes: '{count, plural, one {oddany głos} other {oddanych głosów}}'
+home.stats.participants: '{count, plural, one {unikalna osoba} other {unikalnych osób}}'
+home.stats.comments: '{count, plural, one {opublikowany komentarz} other {opublikowanych komentarzy}}'
+maintenance.read_only_banner: "⚠️ Tryb konserwacji (tylko do\_odczytu) jest aktywny. Tworzenie ankiet, głosowanie i\_komentowanie są\_tymczasowo wyłączone."
+maintenance.read_only_error: "Witryna znajduje się tymczasowo w\_trybie konserwacji (tylko do\_odczytu). Operacje zapisu są\_wyłączone."
+layout.header.my: 'Moje ankiety i głosy'
+layout.header.public_polls: 'Otwarte ankiety publiczne'
+layout.header.preferences: Preferencje
+layout.logout: 'Wyloguj się'
+layout.modal.close: Zamknij
+login.log_in: 'Zaloguj się'
+login.title: 'Logowanie do panelu administracyjnego'
+login.wikimedia.button: 'Kontynuuj z Wikimedia'
+login.wikimedia.error.cancelled: 'Logowanie przez Wikimedia zostało anulowane.'
+login.wikimedia.error.code: 'Serwis Wikimedia nie zwrócił kodu autoryzacyjnego.'
+login.wikimedia.error.generic: 'Nie udało się zalogować przez Wikimedia.'
+login.wikimedia.error.state: 'Sesja logowania Wikimedia wygasła lub jest nieprawidłowa.'
+login.wikimedia.help: "Użyj swojego konta Wikimedia lub Wikipedii, aby uzupełnić dane profilu i\_zarządzać tworzonymi ankietami."
+login.wikimedia.not_configured: 'Logowanie przez Wikimedia nie jest jeszcze skonfigurowane.'
+login.wikimedia.title: 'Zaloguj się przez Wikimedia'
+my.index.admin_link: 'Link administracyjny'
+my.index.description: "Znajdziesz tu wszystkie swoje ankiety i\_głosy zapisane w\_tej przeglądarce. Dla\_większej prywatności usuń je, jeśli współdzielisz przeglądarkę z\_innymi osobami."
+my.index.poll_link: 'Link do ankiety'
+my.index.polls.confirm_removal: "Za chwilę usuniesz wszystkie ankiety z\_tej przeglądarki (same ankiety nadal będą istnieć). Czy na\_pewno chcesz kontynuować?"
+my.index.polls.empty_placeholder: 'Brak ankiet'
+my.index.polls.of_by: 'Ankieta z __date__ autorstwa __author__'
+my.index.polls.remove: 'Usuń ankietę'
+my.index.polls.title: Ankiety
+my.index.remove_all: 'Usuń wszystko'
+my.index.search.success: "Wysłaliśmy do\_Ciebie e-maila z\_linkami do\_Twoich ankiet. Jeśli jej nie\_widzisz, sprawdź folder ze\_spamem."
+my.index.search.title: 'Znajdź moje ankiety po adresie e-mail'
+my.index.title: 'Moje ankiety i głosy'
+my.index.vote_link: 'Link do głosu'
+my.index.votes.confirm_removal: "Za chwilę usuniesz wszystkie głosy z\_tej przeglądarki (same głosy nadal będą istnieć). Czy na\_pewno chcesz kontynuować?"
+my.index.votes.empty_placeholder: 'Brak głosów'
+my.index.votes.meta: 'Autorstwo: __poll_author__ · Data oddania głosu: __vote_date__'
+my.index.votes.remove: 'Usuń głos'
+my.index.votes.title: Głosy
+notifications.close: Zamknij
+pagination.next: 'Następna strona'
+pagination.previous: 'Poprzednia strona'
+polls.admin.comments: Komentarze
+polls.admin.confirm_delete_comment: "Czy na\_pewno chcesz usunąć ten\_komentarz?"
+polls.admin.confirm_delete_vote: "Czy na\_pewno chcesz usunąć ten\_głos?"
+polls.admin.delete: Usuń
+polls.admin.edit: Edytuj
+polls.admin.go_to_poll: 'Przejdź do ankiety'
+polls.admin.have_voted: 'Głos oddany przez: {voter} ({date}).'
+polls.admin.no_comments: 'W ankiecie nie opublikowano żadnych komentarzy.'
+polls.admin.no_votes: 'W ankiecie nie oddano żadnych głosów.'
+polls.admin.title: 'Zarządzanie ankietą'
+polls.admin.votes: Głosy
+polls.authenticate.title: 'Uwierzytelnianie do zabezpieczonej ankiety'
+polls.choose.classic: 'Ankieta klasyczna'
+polls.choose.classic_help: 'Ankieta do wyboru spośród kilku dowolnych opcji.'
+polls.choose.date: 'Ankieta terminów'
+polls.choose.date_help: 'Ankieta do wyboru najlepszej możliwej daty lub przedziału czasowego.'
+polls.choose.next: Dalej
+polls.choose.login_required: "Aby utworzyć ankietę, musisz zalogować się za\_pomocą konta Wikimedia."
+polls.choose.title: 'Wybierz typ ankiety'
+polls.complete.consult: 'Przejdź teraz do swojej ankiety'
+polls.complete.created: "Ankieta „{poll}” została utworzona. Możesz zaprosić inne osoby do\_udziału, udostępniając poniższy link."
+polls.complete.public_link: 'Publiczny link do udostępniania'
+polls.complete.see: 'Zobacz moją ankietę'
+polls.complete.title: 'Twoja ankieta jest gotowa!'
+polls.dates.slots_at_next_step: "Wybierz jedną lub więcej dat. Przedziały czasowe będzie można wskazać w\_kolejnym kroku."
+polls.dates.title: 'Wybierz daty'
+polls.deletion.information: "Uwaga: za\_chwilę usuniesz ankietę „<strong>{title}</strong>” wraz z\_powiązanymi głosami i\_komentarzami."
+polls.deletion.title: 'Usunięcie ankiety'
+polls.edit_vote_mode.any: 'Każda osoba biorąca udział może zmieniać dowolny głos'
+polls.edit_vote_mode.no: 'Osoby biorące udział nie mogą zmieniać swojego głosu'
+polls.edit_vote_mode.own: 'Każda osoba biorąca udział może zmieniać własny głos'
+polls.new.title: 'Tworzenie ankiety'
+polls.new.who_you_are: 'Kim jesteś'
+polls.proposals.best: 'Preferowany wybór'
+polls.proposals.max_votes_limit: "Wykorzystano głosów „tak”: {current} z\_{max}"
+polls.summary.proposals.max_votes: 'maks. {count}'
+polls.public.closed_at: 'Zamyka się {date}'
+polls.show.closing_today: 'Uwaga! Ankieta zamyka się dzisiaj.'
+polls.show.closing_soon: "{days, plural, one {Uwaga! Ankieta zamyka się za\_jeden dzień.} other {Uwaga! Ankieta zamyka się za\_#\_dni.}}"
+polls.show.closing_soon_hours: "{hours, plural, one {Uwaga! Ankieta zamyka się za\_godzinę.} other {Uwaga! Ankieta zamyka się za\_#\_godzin.}}"
+polls.show.closing_soon_minutes: "{minutes, plural, =0 {Uwaga! Ankieta zamyka się za\_mniej niż\_minutę.} one {Uwaga! Ankieta zamyka się za\_minutę.} other {Uwaga! Ankieta zamyka się za\_#\_minut.}}"
+polls.show.duration: 'Czas trwania: {duration} min'
+polls.public.description: 'Przeglądaj aktualnie otwarte ankiety publiczne.'
+polls.public.meta: 'Utworzono przez: {author}'
+polls.public.no_closing_date: 'bez daty zamknięcia'
+polls.public.none: 'Obecnie nie ma otwartych ankiet publicznych.'
+polls.public.open: 'Otwórz ankietę'
+polls.public.open_until: 'Otwarta do {date}'
+polls.public.title: 'Otwarte ankiety publiczne'
+polls.proposals.title: 'Wybierz propozycje'
+polls.settings.notifications.title: Powiadomienia
+polls.settings.options.title: 'Opcje głosowania'
+polls.settings.password.title: 'Zabezpiecz hasłem'
+polls.settings.permissions.title: Uprawnienia
+polls.settings.slug.title: 'Dostosuj link do ankiety'
+polls.settings.title: 'Skonfiguruj ankietę'
+polls.sharing.public_link: 'Publiczny link do udostępniania'
+polls.sharing.send_by_email: 'Wyślij e-mailem'
+polls.sharing.share_by_email: 'Udostępnij e-mailem'
+polls.sharing.share_with_qr_code: 'Udostępnij za pomocą kodu QR'
+polls.sharing.title: 'Udostępnij ankietę'
+polls.show.administer: Zarządzaj
+polls.show.authenticated: 'Uwierzytelnianie przebiegło pomyślnie.'
+polls.show.comment.created: 'Twój komentarz został opublikowany.'
+polls.show.comments.explain: "Twój komentarz będzie bezpośrednio widoczny na\_stronie ankiety."
+polls.show.comments.new: 'Nowy komentarz'
+polls.show.comments.none: 'Nie opublikowano żadnych komentarzy.'
+polls.show.comments.title: Komentarze
+polls.show.and: " i\_"
+polls.show.created_by: 'Ankieta utworzona przez: {by}'
+polls.show.description.translating: 'Tłumaczenie opisu…'
+polls.show.display_list: 'Widok listy'
+polls.show.display_table: 'Widok tabeli'
+polls.show.export_csv: 'Eksportuj (<abbr title="Plik wartości oddzielonych przecinkami">CSV</abbr>)'
+polls.show.is_closed: 'Ta ankieta jest zamknięta.'
+polls.show.login_required_to_vote: 'Aby zagłosować, musisz się zalogować.'
+polls.show.wikimedia_requirements.account_age: "Twoje konto Wikimedia musi mieć co\_najmniej {months}\_mies. stażu, aby\_wziąć udział w\_tym głosowaniu."
+polls.show.wikimedia_requirements.edit_count: "Aby głosować w tej ankiecie, Twoje konto Wikimedia musi mieć co\_najmniej następującą liczbę edycji w\_projekcie {project}: {count}."
+polls.show.wikimedia_requirements.title: "Obecnie nie spełniasz wymagań Wikimedia pozwalających na\_głosowanie w\_tej ankiecie."
+polls.show.wikimedia_requirements.unavailable: 'Nie udało się teraz zweryfikować Twoich uprawnień Wikimedia. Spróbuj ponownie później.'
+polls.show.my_votes.date: '(głos z __date__)'
+polls.show.my_votes.description: "Twoje głosy są\_zapisane w\_tej przeglądarce. Dla większej prywatności usuń je, jeśli współdzielisz przeglądarkę z\_innymi osobami."
+polls.show.my_votes.edit: 'Edytuj głos {authorName}'
+polls.show.my_votes.information: Informacje
+polls.show.my_votes.remove: Usuń
+polls.show.my_votes.title: 'Moje głosy'
+polls.show.no_vote: "Na razie nie\_oddano żadnych głosów, ale bez\_obaw – wkrótce się pojawią. Pamiętaj tylko, aby\_udostępnić ankietę pozostałym osobom!"
+polls.show.poll: Ankieta
+polls.show.print: Drukuj
+polls.show.results: Wyniki
+polls.show.results.winner.title: 'Zwycięska opcja'
+polls.show.results.winner.title_plural: 'Zwycięskie opcje (remis)'
+polls.show.results.winner.info: 'Ankieta dobiegła końca. Zwycięską opcją jest:'
+polls.show.results.winner.info_plural: 'Ankieta zakończyła się remisem pomiędzy następującymi opcjami:'
+polls.show.results.winner.votes: "{countYes, plural, one {1 głos na\_„tak”} other {# głosów na\_„tak”}}"
+polls.show.results.winner.no_votes: "Ankieta zakończyła się bez\_żadnych głosów na\_„tak”."
+polls.show.results.add_to_calendar: 'Dodaj do kalendarza'
+polls.show.results.calendar.google: 'Kalendarz Google'
+polls.show.results.calendar.google_desc: "Zapisz bezpośrednio na\_swoim koncie Google"
+polls.show.results.calendar.ics: 'iCalendar/Nextcloud (.ics)'
+polls.show.results.calendar.ics_desc: "Standardowy plik dla programów Nextcloud, Thunderbird, Kalendarz Apple i\_Outlook"
+polls.show.results.calendar.outlook: 'Outlook/Office 365'
+polls.show.results.calendar.outlook_desc: "Otwórz w\_Outlook Web lub Microsoft 365"
+polls.show.results.calendar.webcal: 'Webcal (aplikacja kalendarza)'
+polls.show.results.calendar.webcal_desc: "Otwórz bezpośrednio w\_domyślnej aplikacji kalendarza na\_swoim urządzeniu"
+polls.show.results.info: "{countChoices, plural, one {Preferowany wybór (<strong>{countYes} na\_„tak”</strong>) to:} other {Preferowane wybory (<strong>{countYes} na\_„tak”</strong>) to:}}"
+polls.show.results.provisional_note: "Głosowanie wciąż trwa. Ostateczne wyniki zostaną ustalone po\_zamknięciu ankiety."
+polls.show.results.results_graph: 'Wykres wyników'
+polls.show.results.title: Wyniki
+polls.show.share: Udostępnij
+polls.show.vote.created: 'Twój głos został potwierdzony.'
+polls.show.vote.updated: 'Twój głos został zmieniony.'
+polls.slots.help: "Przedziały czasowe można wpisywać dowolnie (np.: 8:00 lub rano). Jeśli nie\_określisz przedziału czasowego, pod\_uwagę zostanie wzięty cały dzień."
+polls.slots.same_slots.apply: "Zastosuj te\_same przedziały czasowe do\_wszystkich dat"
+polls.slots.same_slots.title: "Wybierz przedziały czasowe, które mają zostać zastosowane do\_wszystkich dat"
+polls.slots.title: 'Wybierz przedziały czasowe'
+polls.timezone.reference: 'Strefa czasowa odniesienia dla tej ankiety: {timezone}'
+polls.timezone.display.label: "Wyświetlaj przedziały czasowe w\_strefie"
+polls.timezone.display.poll: 'Strefa czasowa ankiety ({timezone})'
+polls.timezone.display.local: 'Moja lokalna strefa czasowa'
+polls.steps: "Krok {step} z\_{total}"
+polls.summary.admin_access: "Zachowaj poniższy link, aby\_móc zarządzać swoją ankietą w\_dowolnym momencie. <strong>Zachowaj ten link wyłącznie dla siebie!</strong>"
+polls.summary.admin_access.sent_by_email: "Ten link został również wysłany do\_Ciebie e-mailem."
+polls.summary.admin_access.title: 'Prywatny link administracyjny'
+polls.summary.admin_access.will_send_by_email: "Ten link zostanie również wysłany do\_Ciebie e-mailem."
+polls.summary.admin_link: 'Prywatny link administracyjny'
+polls.summary.admin_link.remember: "Zapamiętaj link w\_tej przeglądarce"
+polls.summary.admin_link.remember.description: "Zaznaczenie opcji „Zapamiętaj link w\_tej przeglądarce” zapisze tę\_ankietę na\_tym urządzeniu. Umożliwi to późniejsze odnalezienie jej z\_tej samej przeglądarki w\_celu podglądu lub edycji. Dla większej prywatności nie\_zaznaczaj tej\_opcji, jeśli urządzenie jest współdzielone z\_innymi osobami."
+polls.summary.admin_link.remember.information: Informacje
+polls.summary.settings.min_wikimedia_account_age_months: "Minimalny staż konta Wikimedia: {months}\_mies."
+polls.summary.settings.min_wikimedia_edits: "Minimalna liczba edycji Wikimedia: {count} w\_projekcie {project}"
+polls.summary.author.email: 'Adres e‐mail'
+polls.summary.author.name: Pseudonim
+polls.summary.author.no_email: 'Nie podano adresu'
+polls.summary.closed_at: 'Data zamknięcia'
+polls.summary.closed_at.none: Brak
+polls.summary.delete_poll: 'Usuń ankietę'
+polls.summary.edit: Edytuj
+polls.summary.information.title: 'Informacje ogólne'
+polls.summary.is_closed: '(ankieta zamknięta)'
+polls.summary.proposals.title: 'Moje propozycje'
+polls.summary.settings.customised_slug: 'Link do ankiety jest spersonalizowany.'
+polls.summary.settings.edit_vote_mode.any: 'Każda osoba biorąca udział może zmieniać dowolny głos.'
+polls.summary.settings.edit_vote_mode.no: 'Osoby biorące udział nie mogą zmieniać swojego głosu.'
+polls.summary.settings.edit_vote_mode.own: 'Każda osoba biorąca udział może zmieniać własny głos.'
+polls.summary.settings.is_disable_maybe: "Osoby biorące udział nie\_będą mogły głosować „w\_razie potrzeby”."
+polls.summary.settings.is_publicly_listed: "Brak odpowiedzi jest równoznaczny z\_głosem „nie”."
+polls.summary.settings.is_vote_no_by_default: "Ta ankieta pojawi się w\_katalogu publicznym."
+polls.summary.settings.max_votes: "{number, plural, one {Na każdą propozycję może zagłosować maksymalnie jedna osoba.} other {Na każdą propozycję może zagłosować maksymalnie #\_osób.}}"
+polls.summary.settings.notify_on_comments.do: "Otrzymam e-maila przy każdym nowym komentarzu w\_ankiecie."
+polls.summary.settings.notify_on_comments.dont: "Nie otrzymam e-maila po\_dodaniu komentarza w\_ankiecie."
+polls.summary.settings.notify_on_votes.do: "Otrzymam e-maila przy każdym nowym głosie w\_ankiecie."
+polls.summary.settings.notify_on_votes.dont: "Nie otrzymam e-maila po\_oddaniu głosu w\_ankiecie."
+polls.summary.settings.password_protected.full: 'Ankieta jest zabezpieczona hasłem.'
+polls.summary.settings.password_protected.not: 'Ankieta nie jest zabezpieczona hasłem.'
+polls.summary.settings.password_protected.vote: "Ankieta jest zabezpieczona hasłem (wyniki są\_widoczne bez\_hasła)."
+polls.summary.settings.results.private: 'Wyniki ankiety są widoczne wyłącznie dla mnie.'
+polls.summary.settings.results.public: 'Wyniki ankiety są widoczne dla wszystkich.'
+polls.summary.settings.title: 'Opcje ankiety'
+polls.summary.timezone: 'Strefa czasowa'
+polls.summary.title: 'Podsumowanie Twojej ankiety'
+polls.table.toolbar.scroll_to_left.title: 'Przewiń w lewo'
+polls.table.toolbar.scroll_to_right.title: 'Przewiń w prawo'
+polls.table.toolbar.show_less.label: 'Zwiń wiersz'
+polls.table.toolbar.show_less.title: 'Zwiń wiersz, aby ograniczyć wyświetlanie etykiet'
+polls.table.toolbar.show_more.label: 'Rozwiń wiersz'
+polls.table.toolbar.show_more.title: 'Rozwiń wiersz, aby wyświetlić wszystkie etykiety'
+polls.votes.maybe: "W\_razie potrzeby"
+polls.votes.maybe.count: "{count} W\_razie potrzeby"
+polls.votes.maybe.count_alt: '(+{count})'
+polls.votes.no: Nie
+polls.votes.no.count: '{count} Nie'
+polls.votes.sum: Suma
+polls.votes.yes: Tak
+polls.votes.yes.count: '{count} Tak'
+polls.votes.yours: 'Twój głos'
+polls.keyboard_shortcuts.title: Skróty
+polls.keyboard_shortcuts.hint: 'Skróty klawiszowe do szybkiego głosowania'
+polls.keyboard_shortcuts.navigate: Nawiguj
+polls.keyboard_shortcuts.submit: Zapisz
+preferences.edit.title: 'Twoje preferencje'
+polls.show.already_voted: 'W tej ankiecie oddano już Twój głos.'
+my.index.login_required: "Musisz się zalogować, aby zobaczyć swoje ankiety i\_głosy."
+layout.login: 'Zaloguj się'
+home.credits: "Na podstawie narzędzia <a href=\"https://framagit.org/pollaris/pollaris\" style=\"text-decoration: none;\">Pollaris</a> (AGPL\_3) · Modyfikacja: <a href=\"https://github.com/danielyepezgarces\" style=\"text-decoration: none;\">Daniel Yepez Garces</a> · <a href=\"https://github.com/danielyepezgarces/pollaris\" style=\"text-decoration: none;\">Kod źródłowy</a>"
+home.translate: "Pomóż w\_tłumaczeniu"
+preferences.user_info.title: 'Konto Wikimedia'
+preferences.user_info.username: 'Nazwa konta'
+preferences.user_info.email: 'Powiązany adres e-mail'
+preferences.user_info.no_email: "Brak zarejestrowanego adresu e-mail w\_Wikimedia"
+preferences.user_info.help: "Te informacje są\_powiązane z\_Twoim kontem Wikimedia. Jeśli zmienisz nazwę konta (zmiana globalna) lub adres e-mail w\_preferencjach Wikimedia, zostaną one automatycznie zaktualizowane przy kolejnym logowaniu."
+forms.poll_form.author_email.no_email: "Brak adresu e-mail powiązanego z\_Twoim kontem Wikimedia"
+forms.poll_form.author_email.wikimedia_help: "Powiadomienia będą wysyłane na\_adres e-mail powiązany z\_Twoim kontem Wikimedia. Możesz go skonfigurować lub zmienić w\_preferencjach Wikimedia."
+forms.poll_form.author_email.no_email_help: "Aby otrzymywać powiadomienia o\_ankietach, dodaj adres e-mail w\_preferencjach Wikimedia i\_zaloguj się ponownie."
+layout.header.communities: Społeczności
+forms.community_form.name.label: 'Nazwa społeczności'
+forms.community_form.name.help: 'Widoczna nazwa społeczności (np. Wikimedia Polska)'
+forms.community_form.slug.label: 'Własny identyfikator adresu URL (slug)'
+forms.community_form.slug.help: 'Używany w adresie społeczności, np. /communities/moja-grupa'
+forms.community_form.slug.pattern: "Identyfikator (slug) może zawierać wyłącznie litery, cyfry, dywizy i\_podkreślenia"
+forms.community_form.description.label: Opis
+forms.community_form.description.help: 'Krótki opis celu tej społeczności'
+forms.community_form.join_policy.label: 'Zasady dołączania'
+forms.community_form.join_policy.open: "Otwarte: każda osoba z\_linkiem zapraszającym dołącza automatycznie"
+forms.community_form.join_policy.approval: 'Wymagane zatwierdzenie: nowe osoby muszą zostać zatwierdzone przez administrację'
+forms.community_form.telegram_enabled.label: "Włącz powiadomienia bota na\_Telegramie dla tej społeczności"
+forms.community_form.telegram_enabled.help: "Po włączeniu bot będzie ogłaszać nowe ankiety i\_przypomnienia w\_grupie na\_Telegramie"
+forms.community_form.telegram_chat_id.label: "Identyfikator czatu grupy na\_Telegramie (Chat\_ID)"
+forms.community_form.telegram_chat_id.help: "Liczbowy identyfikator grupy na\_Telegramie (np.\_-1001234567890)"
+forms.community_add_member_form.username.label: 'Nazwa konta Wikimedia'
+forms.community_add_member_form.username.help: 'Wpisz dokładną nazwę konta Wikimedia osoby, którą chcesz dodać'
+forms.community_add_member_form.role.label: Rola
+forms.community_add_member_form.role.member: Członek(-kini)
+forms.community_add_member_form.role.admin: Administracja
+forms.community_add_member_form.submit: 'Dodaj członka'
+forms.poll_form.community.label: Społeczność
+forms.poll_form.community.none: 'Brak (ankieta niezależna)'
+forms.poll_form.community.help: "Opcjonalnie powiąż tę\_ankietę z\_jedną ze\_swoich społeczności, aby powiadomić jej członków"
+forms.poll_form.community.fieldset: 'Opcje społeczności'
+forms.poll_form.community_only_vote.label: "Ogranicz głosowanie tylko do\_aktywnych członków społeczności"
+forms.poll_form.community_only_vote.help: "Po włączeniu głos będą mogły oddać wyłącznie osoby należące do\_tej społeczności"
+community.index.title: Społeczności
+community.index.description: "Grupy robocze, oddziały i\_zespoły współpracujące ze\_wspólnymi ankietami oraz przypomnieniami."
+community.index.create_button: 'Utwórz społeczność'
+community.index.my_communities: 'Moje społeczności'
+community.index.all_communities: 'Wszystkie społeczności'
+community.index.none: 'Nie utworzono jeszcze żadnych społeczności. Bądź pierwszą osobą, która ją utworzy!'
+community.members_count: os.
+community.view: Zobacz
+community.new.title: 'Utwórz społeczność'
+community.new.description: "Utwórz grupę do\_organizowania ankiet, powiadamiania członków i\_wysyłania automatycznych przypomnień."
+community.settings.title: 'Ustawienia społeczności'
+community.settings.button: Ustawienia
+community.settings.join_policy.title: "Członkostwo i\_zasady dołączania"
+community.settings.telegram.title: "Integracja z\_grupą na\_Telegramie"
+community.settings.telegram.help_intro: "Dodaj naszego bota na\_Telegramie do\_swojej grupy i\_wpisz jej identyfikator czatu (Chat\_ID), aby\_otrzymywać natychmiastowe powiadomienia i\_przypomnienia o\_głosowaniu."
+community.back_to: 'Wróć do: {name}'
+community.owner: Właściciel(ka)
+community.telegram_active: 'Telegram połączony'
+community.join_policy.open: 'Otwarte dołączanie'
+community.join_policy.approval: 'Wymagane zatwierdzenie'
+community.join_button: 'Dołącz do społeczności'
+community.leave_button: 'Opuść społeczność'
+community.leave_confirm: "Czy na\_pewno chcesz opuścić tę\_społeczność?"
+community.login_to_join: 'Zaloguj się, aby dołączyć'
+community.membership.pending: "Członkostwo oczekuje na\_zatwierdzenie"
+community.invite_link.label: 'Link zapraszający'
+community.invite_link.regenerate: 'Wygeneruj link ponownie'
+community.invite_link.regenerate_confirm: 'Wygenerowanie nowego linku unieważni poprzednie linki zapraszające. Kontynuować?'
+community.pending_requests.title: "Oczekujące prośby o\_dołączenie"
+community.polls.title: 'Ankiety społeczności'
+community.polls.create_button: 'Nowa ankieta dla tej społeczności'
+community.polls.none: "Dla tej społeczności nie\_utworzono jeszcze żadnych ankiet."
+community.polls.members_only_badge: 'Tylko dla członków społeczności'
+community.members.title: Członkowie
+community.members.username: Osoba
+community.members.role: Rola
+community.members.role_admin: Administracja
+community.members.role_member: Członek(-kini)
+community.members.joined_at: 'Data dołączenia'
+community.members.requested_at: 'Data prośby'
+community.members.actions: Działania
+community.members.approve: Zatwierdź
+community.members.reject: Odrzuć
+community.members.remove: Usuń
+community.members.remove_confirm: "Czy na\_pewno chcesz usunąć {username} z\_tej społeczności?"
+community.members.add_manual.title: 'Dodaj członka ręcznie'
+community.members.add_manual.help: 'Dodaj istniejące konto bezpośrednio według nazwy konta Wikimedia.'
+community.flash.created: 'Społeczność została pomyślnie utworzona!'
+community.flash.settings_updated: 'Wygenerowano nowy link zapraszający!'
+community.flash.token_regenerated: 'Wygenerowano nowy link zapraszający!'
+community.flash.already_member: "Należysz już do\_tej społeczności!"
+community.flash.invalid_token: 'Nieprawidłowy lub wygasły link zapraszający.'
+community.flash.joined_success: "Witaj! Jesteś już w\_społeczności."
+community.flash.join_pending: "Twoja prośba o\_dołączenie została wysłana i\_oczekuje na\_zatwierdzenie przez administrację."
+community.flash.user_not_found: "Nie znaleziono konta „{username}”. Aby\_dodać tę\_osobę, musi ona przynajmniej raz zalogować się do\_Pollarisa."
+community.flash.member_added: "Dodano „{username}” do\_społeczności."
+community.flash.member_approved: "Zatwierdzono prośbę o\_dołączenie."
+community.flash.member_removed: "Usunięto osobę ze\_społeczności."
+community.flash.cannot_remove_owner: 'Nie można usunąć osoby będącej właścicielem społeczności.'
+community.flash.owner_cannot_leave: "Osoba będąca właścicielem społeczności nie\_może jej opuścić."
+community.flash.left_success: "Nie należysz już do\_tej społeczności."
+community.slug.already_used: 'Ten identyfikator (slug) jest już używany przez inną społeczność.'
+community.notifications.vote_now: 'Zagłosuj teraz'
+community.notifications.reminder_title: "Przypomnienie o\_zamknięciu ankiety"
+community.notifications.closing_soon: "Zamyka się za\_mniej niż 24\_godziny!"
+community.notifications.leader_changed: 'Zmiana prowadzącej opcji!'
+community.notifications.reminder_6d: "Przypomnienie: zostało 6\_dni na\_oddanie głosu"
+community.notifications.reminder_72h: "Przypomnienie: zostały 72\_godziny na\_oddanie głosu"
+community.notifications.reminder_12h: "Ostatnie 12\_godzin na\_oddanie głosu!"
+community.notifications.reminder_6h: "Ostatnie 6\_godzin na\_oddanie głosu!"
+community.emails.new_poll.body: "W\_społeczności „{community_name}” opublikowano nową ankietę „{poll_name}”. Możesz zagłosować pod następującym linkiem:"
+community.emails.reminder.body: "Przypomnienie: ankieta „{poll_name}” w\_społeczności „{community_name}” wkrótce się zamyka! Jeśli jeszcze nie\_oddano Twojego głosu, zagłosuj tutaj:"
+community.emails.reminder.leader_body: "Prowadząca opcja w\_ankiecie „{poll_name}” w\_społeczności „{community_name}” uległa zmianie! Teraz prowadzi „{leading_option}” ({votes_count, plural, one {#\_głos} other {#\_głosów}}). Jeśli jeszcze nie\_oddano Twojego głosu, możesz wpłynąć na\_wynik:"
+community.emails.opt_out.info: 'Preferencje powiadomień:'
+community.emails.opt_out.poll: "Nie przypominaj mi już o\_tej ankiecie"
+community.emails.opt_out.community: "Wypisz mnie ze\_wszystkich powiadomień e-mail dla społeczności „{community_name}”"
+community.opt_out.success.title: 'Zaktualizowano preferencje powiadomień'
+community.opt_out.success.poll_message: 'Pomyślnie wyłączono dalsze przypomnienia dla ankiety „{poll_name}”.'
+community.opt_out.success.community_message: 'Nie będziesz już otrzymywać powiadomień e-mail dla społeczności „{community_name}”.'
+community.opt_out.view_poll: 'Zobacz ankietę'
+community.opt_out.view_community: 'Zobacz społeczność'
+polls.show.community_label: Społeczność
+polls.show.community_requirements.not_member: "Głosowanie w\_tej ankiecie jest ograniczone do\_aktywnych członków powiązanej społeczności."
+polls.show.voting_requirements.title: "Wymagania do\_głosowania:"
+polls.show.community_requirements.view_community: 'Zobacz społeczność'
+polls.show.community_restricted_login_required: "Głosowanie w\_tej ankiecie jest ograniczone do\_aktywnych członków społeczności „{community}”. Zaloguj się, aby zagłosować."
+credits.title: 'Podziękowania i osoby współtworzące'
+credits.subtitle: "Pollaris to oprogramowanie otwartoźródłowe tłumaczone wolontariacko na\_wiele języków przez społeczność w\_serwisie translatewiki.net."
+credits.stats.translators: 'Osoby tłumaczące'
+credits.stats.languages: 'Przetłumaczone języki'
+credits.cta_translate: "Pomóż w\_tłumaczeniu Pollarisa na\_translatewiki.net"
+credits.export_json: 'Eksportuj jako JSON'
+credits.translators_heading: 'Osoby tłumaczące interfejs'
+credits.translators_description: "Serdecznie dziękujemy wszystkim osobom, które wniosły wkład w\_tłumaczenia za\_pośrednictwem serwisu translatewiki.net:"
+credits.project_heading: 'O projekcie'
+credits.pollaris_original: "Stworzony przez <a href=\"https://framagit.org/pollaris/pollaris\" target=\"_blank\" rel=\"noopener\">Mariena Fressinauda</a> i\_Framasoft (na\_licencji GNU\_AGPL\_v3)."
+credits.toolforge_edition: 'Dostosowana i utrzymywana dla Wikimedia Toolforge przez <a href="https://github.com/danielyepezgarces" target="_blank" rel="noopener">Daniela Yepeza Garcesa</a>.'
+credits.translatewiki_project: 'Lokalizacją zarządza serwis <a href="https://translatewiki.net/wiki/Translating:Pollaris" target="_blank" rel="noopener">translatewiki.net</a>.'
+forms.community_form.email_enabled.label: 'Włącz powiadomienia e-mail dla tej społeczności'
+forms.community_form.email_enabled.help: "Po włączeniu członkowie będą otrzymywać e-maile z\_ogłoszeniami o\_nowych ankietach i\_przypomnieniach o\_zamknięciu"
+forms.poll_form.notify_community_members.label: "Wyślij powiadomienie do\_członków społeczności"
+forms.poll_form.notify_community_members.help: "Powiadom członków społeczności e-mailem i\_na\_Telegramie po\_utworzeniu tej\_ankiety"
+community.settings.email.title: 'Powiadomienia e-mail'
+community.settings.email.help_intro: "Określ, czy członkowie tej społeczności mają otrzymywać automatyczne e-maile o\_nowych ankietach i\_przypomnieniach."
+community.emails_active: 'Powiadomienia e-mail aktywne'
+community.emails_disabled: 'Powiadomienia e-mail wyłączone'
+community.notifications.mute: 'Wycisz powiadomienia'
+community.notifications.unmute: 'Włącz powiadomienia'
+community.notifications.mute_hint: 'Kliknij, aby przestać otrzymywać powiadomienia e-mail dla tej społeczności'
+community.notifications.unmute_hint: 'Kliknij, aby zacząć otrzymywać powiadomienia e-mail dla tej społeczności'
+community.notifications.emails_enabled_flash: 'Powiadomienia e-mail zostały włączone dla tej społeczności.'
+community.notifications.emails_disabled_flash: 'Powiadomienia e-mail zostały wyciszone dla tej społeczności.'
+community.members.notifications: Powiadomienia
+community.notifications.member_receiving_emails: 'Otrzymuje wiadomości e-mail'
+community.notifications.member_muted: 'Ma wyciszone wiadomości e-mail'
+community.notifications.active: Aktywne
+community.notifications.muted: Wyciszone
+community.members.promote: 'Nadaj uprawnienia administracyjne'
+community.members.promote_hint: "Nadaj tej osobie uprawnienia administracyjne w\_społeczności"
+community.members.demote: 'Odbierz uprawnienia administracyjne'
+community.members.demote_hint: 'Odbierz tej osobie uprawnienia administracyjne'
+community.members.demote_confirm: "Czy na\_pewno chcesz odebrać {username} uprawnienia administratorskie?"
+community.flash.member_promoted: 'Przyznano uprawnienia administracyjne: {username}.'
+community.flash.member_demoted: 'Odebrano uprawnienia administracyjne: {username}.'
+community.flash.cannot_change_owner_role: 'Osoba będąca właścicielem społeczności zawsze ma uprawnienia administracyjne.'
+community.settings.localized_names.title: 'Przetłumaczone nazwy'
+community.settings.localized_names.help: "Dodaj nazwy tej społeczności w\_innych językach, aby członkowie oraz osoby odwiedzające widziały jej nazwę w\_swoim języku."
+community.settings.localized_names.label: 'Tłumaczenia nazwy społeczności'
+community.settings.localized_names.name_in_lang: "Nazwa społeczności w\_tym języku"
+community.settings.localized_names.add: 'Dodaj tłumaczenie'
+community.settings.localized_descriptions.title: 'Przetłumaczone opisy'
+community.settings.localized_descriptions.help: "Dodaj osoby tej społeczności w\_innych językach, aby członkowie oraz osoby odwiedzające widziały jej opis w\_swoim języku."
+community.settings.localized_descriptions.label: 'Tłumaczenia opisu społeczności'
+community.settings.localized_descriptions.desc_in_lang: "Opis społeczności w\_tym języku"
+community.settings.localized_descriptions.add: 'Dodaj tłumaczenie opisu'
+community.members.add_manual.button_toggle: 'Dodaj członka'
+community.multilingual_available: "Dostępne tłumaczenia w\_innych językach"
+polls.show.poll_type.date: 'Daty i godziny'
+polls.show.poll_type.classic: 'Standardowe opcje'
+community.polls.votes_count: "{count, plural, one {#\_głos} other {#\_głosów}}"
