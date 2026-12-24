@@ -1,0 +1,41 @@
+{
+	"@metadata": {
+		"authors": [
+			"PanWor"
+		]
+	},
+	"Error": "Błąd",
+	"The CSRF token is invalid. Please try to resubmit the form.": "Wystąpił błąd – prześlij formularz ponownie (nieprawidłowy token CSRF).",
+	"answer.value.invalid": "Wybierz opcję z listy.",
+	"comment.author_name.max_length": "Wpisz nazwę krótsze niż $1 znaków.",
+	"comment.author_name.required": "Wpisz nazwę.",
+	"comment.content.required": "Wpisz wiadomość.",
+	"date.value.required": "Wpisz datę.",
+	"poll.author_email.invalid": "Wpisz prawidłowy adres e-mail.",
+	"poll.author_email.required": "Wpisz adres e-mail.",
+	"poll.author_name.max_length": "Wpisz imię krótsze niż $1 znaków.",
+	"poll.dates.required": "Wybierz co najmniej jedną datę.",
+	"poll.edit_vote_mode.invalid": "Wybierz z listy tryb edycji głosów.",
+	"poll.password.incorrect": "Hasło jest nieprawidłowe.",
+	"poll.password.required": "Hasło jest wymagane.",
+	"poll.timezone_mode.invalid": "Wybierz strefę czasową z listy.",
+	"poll.wikimedia_edits_project.invalid": "Wpisz prawidłową nazwę bazy danych projektu Wikimedia, np. plwiki, commonswiki lub wikidatawiki.",
+	"poll.slug.already_used": "Ten link jest już używany. Wpisz inny.",
+	"poll.slug.max_length": "Wpisz link krótszy niż $1 znaków.",
+	"poll.slug.pattern": "Wpisz link zawierający wyłącznie litery od A do Z, cyfry, dywizy lub podkreślenia.",
+	"poll.slug.required": "Wpisz link.",
+	"poll.title.max_length": "Wpisz tytuł krótszy niż $1 znaków.",
+	"poll.title.required": "Wpisz tytuł.",
+	"poll.type.invalid": "Wybierz typ z listy.",
+	"proposal.label.max_length": "Wpisz propozycję krótszą niż $1 znaków.",
+	"proposal.label.required": "Wpisz propozycję.",
+	"proposal.max_votes.positive": "Maksymalna liczba głosów musi być większa od zera.",
+	"user.author_name.already_used": "Wpisz inną nazwę – ta jest już używana.",
+	"user.username.already_used": "Wpisz inną nazwę konta – ta jest już używana.",
+	"user.username.max_length": "Wpisz nazwę konta krótszą niż $1 znaków.",
+	"user.username.required": "Wpisz nazwę konta.",
+	"vote.author_name.max_length": "Wpisz imię krótsze niż $1 znaków.",
+	"vote.author_name.required": "Wpisz nazwę.",
+	"vote.max_votes.limited": "Na tę propozycję oddano już następującą liczbę głosów: $1 – nie możesz na nią zagłosować.",
+	"vote.owner.already_voted": "W tej ankiecie oddano już Twój głos."
+}
